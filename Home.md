@@ -1,5 +1,8 @@
 # 校园叮当答辩讲解稿
 
+**答辩PPT**下载链接
+<http://xiaoyuandingdang-xydd.stor.sinaapp.com/xydd_report.pptx>
+
 各位评委老师大家好，我们是来自山东师范大学的校园叮当团队，我是刘新桐。
 首先由我对我们齐鲁软件大赛的作品，基于Web Service的云端应用校园叮当，进行作品讲解。
 
